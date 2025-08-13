@@ -1,0 +1,85 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+body {
+  color: white;
+  background-image: url(../images/9ace92eca4215a310ce30f53f1f36469.jpg);
+  background-size: cover;
+  background-repeat: repeat-y;
+}
+.container {
+  width: 100%;
+  height: 100vh;
+  padding-top: 30px;
+}
+.parent {
+  width: 70%;
+  padding-top: 10%;
+  margin: auto;
+  backdrop-filter: blur(30px);
+  box-shadow: 0px 0px 30px rgba(227, 228, 237, 0.37);
+  border: 2px solid rgba(225, 225, 225, 0.18);
+  padding: 20px;
+}
+h2 {
+  font-size: 30px;
+  position: relative;
+  left: 45px;
+}
+
+h2::before {
+  position: absolute;
+  content: "";
+  background-image: url(../images/notes.png);
+  width: 45px;
+  height: 45px;
+  background-size: cover; /* or contain */
+  background-repeat: no-repeat;
+  left: -45px;
+  top: -2px;
+}
+button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 0;
+  outline: 0;
+  background-color: black;
+  color: white;
+  transition: 1s;
+  cursor: pointer;
+  font-size: 18px;
+}
+button:hover {
+  background-color: rgba(225, 225, 225, 0.22);
+}
+button img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+.textArea {
+  /* width: 100%; */
+  width: inherit;
+  min-height: 150px;
+  position: relative;
+  background-color: white;
+  color: black;
+  border-radius: 10px;
+  outline-offset: 0;
+  border: 0;
+  outline: 0;
+  padding: 10px;
+}
+
+.textArea img {
+  right: 0;
+  bottom: 2px;
+  position: absolute;
+  width: 30px;
+  height: 25px;
+  cursor: pointer;
+}
